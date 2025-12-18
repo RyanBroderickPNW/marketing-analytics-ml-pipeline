@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Local DB
+*.duckdb
+
+# Secrets / credentials (DO NOT COMMIT)
+google-ads.yaml
+*.yaml
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
